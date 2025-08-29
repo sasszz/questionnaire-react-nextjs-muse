@@ -1,0 +1,173 @@
+{
+  "version": "0.1",
+  "items": [
+    {
+      "id": "PM1",
+      "text": "My partner is usually optimistic and cheerful around me, even during stressful times.",
+      "category": "Positivity",
+      "polarity": true
+    },
+    {
+      "id": "PM2",
+      "text": "My partner makes an effort to create fun moments together (like planning enjoyable activities or jokes to make me laugh).",
+      "category": "Positivity",
+      "polarity": true
+    },
+    {
+      "id": "PM3",
+      "text": "My partner has a short temper with me. (He/She easily gets annoyed or irritable.)",
+      "category": "Positivity",
+      "polarity": false
+    },
+    {
+      "id": "PM4",
+      "text": "Even when we disagree, my partner stays respectful and kind toward me.",
+      "category": "Positivity",
+      "polarity": true
+    },
+    {
+      "id": "PM5",
+      "text": "My partner often expresses commitment to me – for example, talking about our future or saying ‘I’m so glad we’re together.’",
+      "category": "Assurances",
+      "polarity": true
+    },
+    {
+      "id": "PM6",
+      "text": "My partner lets me know in words and actions that I’m loved and valued.",
+      "category": "Assurances",
+      "polarity": true
+    },
+    {
+      "id": "PM7",
+      "text": "My partner is hesitant to talk about long-term plans (like trips, living together, etc.).",
+      "category": "Assurances",
+      "polarity": false
+    },
+    {
+      "id": "PM8",
+      "text": "My partner frequently shows appreciation for me (e.g., thanking me for things I do, complimenting me).",
+      "category": "Assurances",
+      "polarity": true
+    },
+    {
+      "id": "PM9",
+      "text": "When I’m upset or down, my partner is supportive and understanding – he/she listens and tries to help.",
+      "category": "Understanding",
+      "polarity": true
+    },
+    {
+      "id": "PM10",
+      "text": "My partner is forgiving when I make mistakes; he/she doesn’t hold grudges.",
+      "category": "Understanding",
+      "polarity": true
+    },
+    {
+      "id": "PM11",
+      "text": "If I’m struggling with something, my partner will drop other things to help me out.",
+      "category": "Understanding",
+      "polarity": true
+    },
+    {
+      "id": "PM12",
+      "text": "My partner sometimes dismisses my feelings or tells me I’m overreacting.",
+      "category": "Understanding",
+      "polarity": false
+    },
+    {
+      "id": "PM13",
+      "text": "My partner initiates conversations about our relationship – like how we’re doing or where we’re headed.",
+      "category": "Relationship Talk (Openness)",
+      "polarity": true
+    },
+    {
+      "id": "PM14",
+      "text": "My partner and I openly discuss any issues or tensions in our relationship.",
+      "category": "Relationship Talk (Openness)",
+      "polarity": true
+    },
+    {
+      "id": "PM15",
+      "text": "My partner tends to avoid serious conversations about our relationship.",
+      "category": "Relationship Talk (Openness)",
+      "polarity": false
+    },
+    {
+      "id": "PM16",
+      "text": "My partner encourages us to set aside time to check in with each other about how the relationship is going.",
+      "category": "Relationship Talk (Openness)",
+      "polarity": true
+    },
+    {
+      "id": "PM17",
+      "text": "My partner shares his/her feelings with me openly.",
+      "category": "Self-Disclosure",
+      "polarity": true
+    },
+    {
+      "id": "PM18",
+      "text": "My partner tells me about his/her day, dreams, and worries – I know what’s going on in my partner’s life.",
+      "category": "Self-Disclosure",
+      "polarity": true
+    },
+    {
+      "id": "PM19",
+      "text": "My partner is pretty guarded and doesn’t share a lot with me.",
+      "category": "Self-Disclosure",
+      "polarity": false
+    },
+    {
+      "id": "PM20",
+      "text": "My partner opens up to me about personal challenges or fears.",
+      "category": "Self-Disclosure",
+      "polarity": true
+    },
+    {
+      "id": "PM21",
+      "text": "My partner introduces me to and includes me in activities with his/her friends and family.",
+      "category": "Social Networks",
+      "polarity": true
+    },
+    {
+      "id": "PM22",
+      "text": "My partner enjoys when we spend time with mutual friends or family together.",
+      "category": "Social Networks",
+      "polarity": true
+    },
+    {
+      "id": "PM23",
+      "text": "My partner keeps me separate from his/her friends or family (we rarely mingle).",
+      "category": "Social Networks",
+      "polarity": false
+    },
+    {
+      "id": "PM24",
+      "text": "My partner and I have a lot of shared friends and social activities.",
+      "category": "Social Networks",
+      "polarity": true
+    },
+    {
+      "id": "PM25",
+      "text": "My partner and I split chores and responsibilities fairly in our relationship.",
+      "category": "Sharing Tasks",
+      "polarity": true
+    },
+    {
+      "id": "PM26",
+      "text": "My partner helps me out when I’m overwhelmed with things to do.",
+      "category": "Sharing Tasks",
+      "polarity": true
+    },
+    {
+      "id": "PM27",
+      "text": "I feel like I end up doing more than my fair share in this relationship.",
+      "category": "Sharing Tasks",
+      "polarity": false
+    },
+    {
+      "id": "PM28",
+      "text": "My partner actively works on projects or goals together with me (like planning trips, budgeting, etc.).",
+      "category": "Sharing Tasks",
+      "polarity": true
+    }
+  ]
+}
